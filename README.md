@@ -1,3 +1,5 @@
+
+
 # Rodando a Solução
 
 Script Node.js simples que faz uma chamada à API Chat Completions da OpenAI e imprime a resposta.

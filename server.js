@@ -13,6 +13,7 @@ const VERIFY_TOKEN = process.env.VERIFY_TOKEN; // Senha que você inventa no pai
 // 1. VALIDAÇÃO DO WEBHOOK (Obrigatório para a Meta)
 // Ocorre apenas quando você clica em "Verificar e Salvar" no painel da Meta
 app.get('/webhook', (req, res) => {
+    
     const mode = req.query['hub.mode'];
     const token = req.query['hub.verify_token'];
     const challenge = req.query['hub.challenge'];

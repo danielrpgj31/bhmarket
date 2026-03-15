@@ -2,11 +2,12 @@
   "name": "bhmarket-chat-validator",
   "version": "0.1.0",
   "description": "Script simples para validar chamadas ao ChatGPT",
-  "main": "validaChatGPT.js",
+  "main": "server.js",
   "engines": {
     "node": ">=18"
   },
   "scripts": {
+    "start": "node server.js",
     "validate": "node validaChatGPT.js"
   },
   "dependencies": {
