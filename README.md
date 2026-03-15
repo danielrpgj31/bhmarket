@@ -14,6 +14,7 @@ Script Node.js simples que faz uma chamada à API Chat Completions da OpenAI e i
 
 Configurar Empresa no https://business.facebook.com/
 Configurar webhook no https://developers.facebook.com/
+Token de Acesso Permanente https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started#1--acquire-an-access-token-using-a-system-user-or-facebook-login
 
 ## Dev e Instalação do Webhook
 
